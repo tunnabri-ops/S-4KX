@@ -1,0 +1,1 @@
+{"configurations":[{"args":["--extensionDevelopmentPath=${workspaceFolder}"],"name":"Run S-4KX Extension","outFiles":["${workspaceFolder}/out/**/*.js"],"preLaunchTask":"${defaultBuildTask}","request":"launch","type":"extensionHost"}],"version":"0.2.0"}

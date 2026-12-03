@@ -1,0 +1,1 @@
+{"tasks":[{"group":{"isDefault":true,"kind":"build"},"label":"npm: compile","options":{"cwd":"${workspaceFolder}"},"problemMatcher":"$tsc","script":"npm run compile","type":"npm"},{"group":"build","label":"npm: watch","options":{"cwd":"${workspaceFolder}"},"problemMatcher":"$tsc-watch","script":"npm run watch","type":"npm"}],"version":"2.0.0"}
