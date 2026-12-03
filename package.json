@@ -1,0 +1,352 @@
+{
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "bugs": {
+    "url": "https://github.com/tunnabri-ops/S-4KX/issues"
+  },
+  "categories": [
+    "AI",
+    "Other"
+  ],
+  "contributes": {
+    "chatParticipants": [
+      {
+        "description": "Ask about any skill from the bundled set, your sources or your custom skills — type @s4kx-skills <skill name> in Copilot Chat.",
+        "id": "s4kx-skills",
+        "isSticky": false,
+        "name": "s4kx-skills"
+      }
+    ],
+    "commands": [
+      {
+        "category": "S-4KX",
+        "command": "s4kx.browseSkills",
+        "title": "S-4KX: Browse Skills"
+      },
+      {
+        "category": "S-4KX",
+        "command": "s4kx.insertSkill",
+        "title": "S-4KX: Insert Skill at Cursor"
+      },
+      {
+        "category": "S-4KX",
+        "command": "s4kx.applyToSelection",
+        "title": "S-4KX: Apply Skill to Selected Code"
+      },
+      {
+        "category": "S-4KX",
+        "command": "s4kx.sendToChat",
+        "title": "S-4KX: Send Skill to Copilot Chat"
+      },
+      {
+        "category": "S-4KX",
+        "command": "s4kx.showSkillDetail",
+        "title": "S-4KX: Show Skill Details"
+      },
+      {
+        "category": "S-4KX",
+        "command": "s4kx.openSkillChat",
+        "title": "S-4KX: Open Skill Chat"
+      },
+      {
+        "category": "S-4KX",
+        "command": "s4kx.addSkillSource",
+        "title": "S-4KX: Add Skill Source (Any GitHub Repo)"
+      },
+      {
+        "category": "S-4KX",
+        "command": "s4kx.manageSkillSources",
+        "title": "S-4KX: Manage Skill Sources"
+      },
+      {
+        "category": "S-4KX",
+        "command": "s4kx.refreshSkillSources",
+        "title": "S-4KX: Refresh Skill Sources"
+      },
+      {
+        "category": "S-4KX",
+        "command": "s4kx.installSkillPack",
+        "title": "S-4KX: Install a Curated Skill Pack"
+      },
+      {
+        "category": "S-4KX",
+        "command": "s4kx.importSkillFromUrl",
+        "title": "S-4KX: Import Skill from GitHub URL"
+      },
+      {
+        "category": "S-4KX",
+        "command": "s4kx.importSkillFromFolder",
+        "title": "S-4KX: Import Skills from Local Folder"
+      },
+      {
+        "category": "S-4KX",
+        "command": "s4kx.exportMySkills",
+        "title": "S-4KX: Export My Skills as a Pack"
+      },
+      {
+        "category": "S-4KX",
+        "command": "s4kx.importPack",
+        "title": "S-4KX: Import a Skills Pack"
+      },
+      {
+        "category": "S-4KX",
+        "command": "s4kx.toggleUsageSort",
+        "title": "S-4KX: Sort Skills by Most Used"
+      },
+      {
+        "category": "S-4KX",
+        "command": "s4kx.updateFromGitHub",
+        "title": "S-4KX: Update Skills from GitHub"
+      },
+      {
+        "category": "S-4KX",
+        "command": "s4kx.addCustomSkill",
+        "title": "S-4KX: Add a Custom Skill"
+      },
+      {
+        "category": "S-4KX",
+        "command": "s4kx.deleteCustomSkill",
+        "title": "S-4KX: Delete a Custom Skill"
+      },
+      {
+        "category": "S-4KX",
+        "command": "s4kx.toggleFavorite",
+        "title": "S-4KX: Star / Unstar Skill"
+      },
+      {
+        "category": "S-4KX",
+        "command": "s4kx.runChain",
+        "title": "S-4KX: Run a Skill Chain"
+      },
+      {
+        "category": "S-4KX",
+        "command": "s4kx.createProject",
+        "title": "S-4KX: Create Project from Template"
+      },
+      {
+        "category": "S-4KX",
+        "command": "s4kx.searchSkills",
+        "title": "S-4KX: Search Skills"
+      },
+      {
+        "category": "S-4KX",
+        "command": "s4kx.clearSearch",
+        "title": "S-4KX: Clear Skill Search"
+      },
+      {
+        "category": "S-4KX",
+        "command": "s4kx.refreshSkills",
+        "title": "S-4KX: Refresh Skills View"
+      },
+      {
+        "category": "S-4KX",
+        "command": "s4kx.showSuggestedSkills",
+        "title": "S-4KX: Show Skills for This File"
+      },
+      {
+        "category": "S-4KX",
+        "command": "s4kx.sendToAnyAI",
+        "title": "S-4KX: Send Skill to Any AI"
+      },
+      {
+        "category": "S-4KX",
+        "command": "s4kx.showUsageDashboard",
+        "title": "S-4KX: Show Usage Dashboard"
+      },
+      {
+        "category": "S-4KX",
+        "command": "s4kx.createProjectConfig",
+        "title": "S-4KX: Create Project Skills Config (.vscode/s4kx.json)"
+      },
+      {
+        "category": "S-4KX",
+        "command": "s4kx.openDiscover",
+        "title": "S-4KX: Open Discover"
+      }
+    ],
+    "configuration": {
+      "properties": {
+        "s4kx.autoActivate": {
+          "default": true,
+          "description": "Suggest the best skill when you change editor, save, type (debounced) or when the active file has errors. Suggestions come from observable editor events only — the extension cannot see inside Copilot, Claude or Cursor.",
+          "type": "boolean"
+        },
+        "s4kx.autoSuggest": {
+          "default": true,
+          "description": "Show a status-bar suggestion with the best matching skills for the active file.",
+          "type": "boolean"
+        },
+        "s4kx.language": {
+          "default": "bn",
+          "description": "Language of the Skill Chat panel and skill detail buttons (bn = Bangla, en = English). Skill matching works in both languages either way.",
+          "enum": [
+            "bn",
+            "en"
+          ],
+          "type": "string"
+        },
+        "s4kx.skillSources": {
+          "default": [],
+          "description": "GitHub repos to load skills from, in addition to the 30 bundled skills. Each entry: { owner, repo, branch, subfolder, enabled }.",
+          "items": {
+            "properties": {
+              "branch": {
+                "default": "main",
+                "type": "string"
+              },
+              "enabled": {
+                "default": true,
+                "type": "boolean"
+              },
+              "owner": {
+                "type": "string"
+              },
+              "repo": {
+                "type": "string"
+              },
+              "subfolder": {
+                "default": "",
+                "type": "string"
+              }
+            },
+            "required": [
+              "owner",
+              "repo"
+            ],
+            "type": "object"
+          },
+          "type": "array"
+        },
+        "s4kx.updateOnStartup": {
+          "default": false,
+          "description": "Check GitHub for newer skills and refresh enabled skill sources when VS Code starts (needs internet; failures are silent and the bundled skills are kept).",
+          "type": "boolean"
+        }
+      },
+      "title": "S-4KX"
+    },
+    "menus": {
+      "view/item/context": [
+        {
+          "command": "s4kx.showSkillDetail",
+          "group": "inline",
+          "when": "view == s4kxSkillsView && viewItem == skill"
+        },
+        {
+          "command": "s4kx.insertSkill",
+          "group": "inline",
+          "when": "view == s4kxSkillsView && viewItem == skill"
+        },
+        {
+          "command": "s4kx.toggleFavorite",
+          "group": "inline",
+          "when": "view == s4kxSkillsView && viewItem == skill"
+        },
+        {
+          "command": "s4kx.applyToSelection",
+          "when": "view == s4kxSkillsView && viewItem == skill"
+        },
+        {
+          "command": "s4kx.sendToChat",
+          "when": "view == s4kxSkillsView && viewItem == skill"
+        },
+        {
+          "command": "s4kx.deleteCustomSkill",
+          "when": "view == s4kxSkillsView && viewItem == customSkill"
+        },
+        {
+          "command": "s4kx.sendToAnyAI",
+          "when": "view == s4kxSkillsView && viewItem == skill"
+        }
+      ],
+      "view/title": [
+        {
+          "command": "s4kx.searchSkills",
+          "group": "navigation",
+          "when": "view == s4kxSkillsView"
+        },
+        {
+          "command": "s4kx.refreshSkills",
+          "group": "navigation",
+          "when": "view == s4kxSkillsView"
+        },
+        {
+          "command": "s4kx.openSkillChat",
+          "group": "navigation",
+          "when": "view == s4kxSkillsView"
+        }
+      ]
+    },
+    "views": {
+      "s-4kx": [
+        {
+          "contextualTitle": "AI Skills",
+          "icon": "media/icon.svg",
+          "id": "s4kxSkillsView",
+          "name": "AI Skills"
+        },
+        {
+          "id": "s4kxSkillChatView",
+          "name": "Skill Chat",
+          "type": "webview"
+        },
+        {
+          "id": "s4kxDiscoverView",
+          "name": "Discover",
+          "type": "webview"
+        }
+      ]
+    },
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "icon": "media/icon.svg",
+          "id": "s-4kx",
+          "title": "S-4KX"
+        }
+      ]
+    }
+  },
+  "description": "S-4KX — Use any GitHub repo's AI agent skills inside VS Code: bundled skills by default, add any repo or your own skills, chat normally, and auto-activate when you code with any AI.",
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "@types/vscode": "^1.90.0",
+    "@vscode/vsce": "^2.26.0",
+    "typescript": "^5.4.0"
+  },
+  "displayName": "S-4KX",
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "homepage": "https://github.com/tunnabri-ops/S-4KX#readme",
+  "keywords": [
+    "ai",
+    "agent",
+    "skills",
+    "copilot",
+    "chat",
+    "mern",
+    "bangla",
+    "github",
+    "mcp"
+  ],
+  "license": "MIT",
+  "main": "./out/extension.js",
+  "name": "s-4kx",
+  "publisher": "tunnabri-ops",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tunnabri-ops/S-4KX"
+  },
+  "scripts": {
+    "build-skills-data": "node scripts/build-skills-data.mjs",
+    "compile": "tsc -p ./",
+    "package": "vsce package",
+    "pretest": "npm run compile",
+    "test": "node --test test/*.test.mjs",
+    "vscode:prepublish": "npm run compile",
+    "watch": "tsc -watch -p ./"
+  },
+  "version": "1.0.0"
+}
